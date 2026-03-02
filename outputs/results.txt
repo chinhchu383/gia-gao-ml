@@ -1,0 +1,21 @@
+KẾT QUẢ PHÂN TÍCH DỮ LIỆU GIÁ GẠO
+=====================================
+Kích thước training set: 86 mẫu
+Kích thước test set: 22 mẫu
+
+KẾT QUẢ MÔ HÌNH:
+- Ridge: MSE=25383562.1436, RMSE=5038.2102, R2=-0.0428
+- RandomForest: MSE=25750380.1057, RMSE=5074.4832, R2=-0.0578
+
+Best model: Ridge
+
+Hệ số / Feature importances:
+- Lượng mưa: 121.328185
+- Nhiệt độ: -219.585747
+- Tỷ giá: -36.569643
+- Lượng xuất khẩu: -29.351747
+- year: -82.181746
+- month: -139.411516
+- lag1: -45.031473
+- lag12: -170.144752
+- Intercept: 12160.096043
