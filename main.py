@@ -1,5 +1,4 @@
-# === SCRIPT HOÀN CHỈNH: load -> tiền xử lý -> train -> Gini + Permutation importance (safe) ===
-# Dán nguyên vào 1 cell Jupyter / Colab hoặc lưu file và chạy python script.py
+
 import os
 import time
 import pandas as pd
